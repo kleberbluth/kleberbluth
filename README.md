@@ -73,4 +73,4 @@ reprodução, notificação e controles na tela de bloqueio.
 
 ## Contato
 
-mailto:kleberbluth@gmail.com
+<a href="mailto:kleberbluth@gmail.com">kleberbluth@gmail.com</a>
