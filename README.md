@@ -1,76 +1,28 @@
-<h1 align="center">Kleber A.</h1>
-<p align="center">Desenvolvimento Web · UI/UX · Apps Mobile</p>
-<p align="center">Interfaces minimalistas, fluidas e personalizáveis, da web ao Android.</p>
+# Kleber A.
 
-<p align="center">
-  <a href="#projetos">Projetos</a> ·
-  <a href="#habilidades">Habilidades</a> ·
-  <a href="#contato">Contato</a>
-</p>
-
----
+Desenvolvimento web, aplicativos mobile e design UI/UX.
 
 ## Projetos
 
-### Nogaudio · Player de música para Android
-Player offline com foco em design minimalista e personalização total. Interface em
-HTML, CSS e JavaScript empacotada com Capacitor, com módulo nativo em Java para
-reprodução, notificação e controles na tela de bloqueio.
-
-<p align="center">
-  <img src="imagens/nogaudio-player.png" width="24%">
-  <img src="imagens/nogaudio-biblioteca.png" width="24%">
-  <img src="imagens/nogaudio-playlist.png" width="24%">
-  <img src="imagens/nogaudio-config.png" width="24%">
-</p>
-
-**Destaques de UI/UX**
-- Temas claro, escuro e preto total, com cor principal à escolha do usuário
-- Gestos: capa em carrossel, mini player que abre arrastando e player que fecha arrastando
-- Linha de progresso personalizável (reta, arredondada ou ondulada e animada)
-- Mini player, listas e grades configuráveis (densidade, formato das capas, colunas)
-- Desfazer em ações sensíveis, avisos discretos e animações com opção de reduzir ou desligar
-- Interface de ponta a ponta, que respeita as barras do sistema e o teclado
-
-**Destaques técnicos**
-- Sistema de temas por variáveis CSS
-- Listas longas fluidas (renderização sob demanda e cache da biblioteca)
-- Armazenamento local com IndexedDB e localStorage
-- Notificação e sessão de mídia nativas, independentes da interface
-- Compilação e assinatura do APK automatizadas com GitHub Actions
-- Scripts em Python para ajustar o projeto Android e gerar os ícones
-
-`HTML` `CSS` `JavaScript` `Capacitor` `Java` `Android` `Python` `GitHub Actions`
-
-*Código privado.*
-
----
+**[Nogaudio](https://github.com/kleberbluth/nogaudio-player)**: player de música offline para Android, com o conforto de um app de streaming.
 
 ## Habilidades
 
-| Área | Tecnologias |
-|---|---|
-| **Desenvolvimento web** | HTML5, CSS3 (flexbox, grid, variáveis, animações), JavaScript (ES6+, async/await, DOM, Pointer Events, Canvas) |
-| **UI/UX** | Design minimalista, sistemas de temas, personalização, microinterações, gestos, interfaces responsivas |
-| **Mobile** | Capacitor, Android (serviços, notificações, MediaSession, WebView), Java |
-| **Dados no cliente** | IndexedDB, localStorage, JSON |
-| **Automação** | Python, Node.js, npm, scripts de build |
-| **Ferramentas** | Git, GitHub, GitHub Actions (CI/CD) |
-| **Qualidade** | Testes de interface com jsdom, otimização de desempenho |
-
-![HTML](https://img.shields.io/badge/HTML5-111?logo=html5&logoColor=e34f26)
-![CSS](https://img.shields.io/badge/CSS3-111?logo=css3&logoColor=1572b6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111?logo=javascript&logoColor=f7df1e)
-![Python](https://img.shields.io/badge/Python-111?logo=python&logoColor=3776ab)
-![Java](https://img.shields.io/badge/Java-111?logo=openjdk&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-111?logo=capacitor&logoColor=119eff)
-![Android](https://img.shields.io/badge/Android-111?logo=android&logoColor=3ddc84)
-![Node.js](https://img.shields.io/badge/Node.js-111?logo=nodedotjs&logoColor=5fa04e)
-![Git](https://img.shields.io/badge/Git-111?logo=git&logoColor=f05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111?logo=githubactions&logoColor=2088ff)
-
----
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-FF4A4A?style=flat)
 
 ## Contato
 
-<a href="mailto:kleberbluth@gmail.com">kleberbluth@gmail.com</a>
+[kleberbluth@gmail.com](mailto:kleberbluth@gmail.com)
