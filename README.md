@@ -1,10 +1,10 @@
 # Kleber A.
 
-Desenvolvimento web, aplicativos mobile e design UI/UX.
+Interesse em desenvolvimento web, aplicativos mobile e design UI/UX.
 
-## Projetos
+## Projeto
 
-**[Nogaudio](https://github.com/kleberbluth/nogaudio-player)**: player de música offline para Android, com o conforto de um app de streaming.
+<img src="https://github.com/kleberbluth/nogaudio-player/blob/main/docs/imagens/logo.png?raw=true" alt="" width="20" align="absmiddle"> **[Nogaudio](https://github.com/kleberbluth/nogaudio-player)**: player de música offline para Android, com o conforto de um app de streaming. Para ouvir as músicas salvas no celular com a aparência de um app de streaming: biblioteca, playlists, fila e player, tudo offline.
 
 ## Habilidades
 
